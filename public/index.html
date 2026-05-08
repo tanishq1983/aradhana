@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nature Hand Symphony</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="stylesheet" href="./styles.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <main class="stage">
+      <video id="camera" playsinline muted></video>
+      <canvas id="scene" aria-label="Interactive hand tracking visualizer"></canvas>
+
+      <section class="panel" aria-label="Sound controls">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <div>
+            <h1>Nature Hand Symphony</h1>
+            <p id="status">Allow camera, then raise one hand.</p>
+          </div>
+        </div>
+
+        <div class="controls" id="controls">
+          <button class="sound-toggle active" data-finger="thumb" type="button">
+            <span class="dot thumb"></span>
+            <span>River</span>
+          </button>
+          <button class="sound-toggle active" data-finger="index" type="button">
+            <span class="dot index"></span>
+            <span>Birds</span>
+          </button>
+          <button class="sound-toggle active" data-finger="middle" type="button">
+            <span class="dot middle"></span>
+            <span>Rain</span>
+          </button>
+          <button class="sound-toggle active" data-finger="ring" type="button">
+            <span class="dot ring"></span>
+            <span>Wind</span>
+          </button>
+          <button class="sound-toggle active" data-finger="pinky" type="button">
+            <span class="dot pinky"></span>
+            <span>Ocean</span>
+          </button>
+        </div>
+
+        <div class="meters" aria-hidden="true">
+          <span data-meter="thumb"></span>
+          <span data-meter="index"></span>
+          <span data-meter="middle"></span>
+          <span data-meter="ring"></span>
+          <span data-meter="pinky"></span>
+        </div>
+      </section>
+
+      <button class="start-button" id="startAudio" type="button">Start Sound</button>
+    </main>
+  </body>
+</html>

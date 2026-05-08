@@ -1,0 +1,9 @@
+{
+  "name": "nature-hand-symphony",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive cinematic hand-tracking nature sound mixer.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
